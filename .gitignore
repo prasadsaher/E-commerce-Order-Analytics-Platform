@@ -1,0 +1,25 @@
+# virtual env
+venv/
+
+# python cache
+__pycache__/
+*.pyc
+
+# logs
+logs/
+*.log
+
+# spark temp
+spark-warehouse/
+
+# vscode
+.vscode/
+
+# env files
+.env
+
+# data files
+data/raw/*
+data/processed/*
+data/curated/*
+data/archive/*

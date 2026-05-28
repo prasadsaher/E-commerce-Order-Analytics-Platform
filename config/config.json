@@ -1,0 +1,22 @@
+{
+    "paths": {
+        "raw":"data/raw",
+        "processed":"data/processed",
+        "curated":"data/curated",
+        "archive":"data/archive"
+    },
+    "logging":{
+        "log_file":"logs/pipeline.log"
+    },
+    "sqlserver":{
+        "server":"LAPTOP-MCB0INHD\\MSSQLSERVER01",
+        "database":"AdventureWorks2022"
+    },
+    "postgres":{
+        "host":"localhost",
+        "database":"EcommerceWarehouseDB",
+         "user": "postgres",
+        "password": "modak0992#",
+        "port": 5432
+    }
+}
